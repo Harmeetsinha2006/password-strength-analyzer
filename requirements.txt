@@ -1,0 +1,2 @@
+streamlit>=1.32.0
+zxcvbn>=4.4.28
